@@ -13,7 +13,7 @@ public class ProjectSecurityConfig {
     SecurityFilterChain defaultSecurityFilterChain(HttpSecurity http) throws Exception {
 //        http.authorizeHttpRequests((requests) ->
 //                ((AuthorizeHttpRequestsConfigurer.AuthorizedUrl) requests.anyRequest()).authenticated());
-        http.authorizeHttpRequests( requests -> requests.requestMatchers("/account","/loans","/balance","/cards")
+        http.authorizeHttpRequests( requests -> requests.requestMatchers("/myAccount","/myLoans","/myBalance","/myCards")
                                                             .authenticated()
                 .requestMatchers("/contact","/notices").permitAll());
         http.formLogin(Customizer.withDefaults());

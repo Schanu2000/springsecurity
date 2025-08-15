@@ -6,7 +6,7 @@ import org.springframework.web.bind.annotation.RestController;
 @RestController
 public class CardsController {
 
-    @GetMapping("cards")
+    @GetMapping("myCards")
     public String cards() {
         return "cards page";
     }
