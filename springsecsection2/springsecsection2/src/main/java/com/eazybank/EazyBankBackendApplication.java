@@ -1,4 +1,4 @@
-package com.eazybank.springsecsection1;
+package com.eazybank;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
